@@ -20,6 +20,6 @@ Specific setting can be found in setup.cfg, but the current dbt-firebolt specs a
 1. Flake8, per Black suggestions:
     1. Ignores E203, dealing with `:` in list slices.
     1. Ignores W503, which deals with operator alignment.
-    1. Ignores F401—ignore unused imports—on `__init__.py`.
+    1. Ignores F401—ignore unused imports—on `__init__.py` files.
     1. Sets line length = 88.
 1. Black: prefer single quotes
